@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>GPS Tracker</title>
+  <style>
+    body { background:black; color:#0f0; font-family:monospace; }
+  </style>
+</head>
+<body>
+<h3>Connecting to satellite...</h3>
+<pre id="log"></pre>
+
+<script>
+let lines = [
+  "Initializing GPS module...",
+  "Scanning IP address...",
+  "Connecting to satellite...",
+  "Decrypting location data...",
+  "Latitude: 33.5731",
+  "Longitude: -7.5898",
+  "Location locked ✅"
+];
+let i = 0;
+setInterval(() => {
+  if(i < lines.length){
+    document.getElementById("log").innerHTML += lines[i] + "\n";
+    i++;
+  }
+}, 700);
+</script>
+</body>
+</html>
